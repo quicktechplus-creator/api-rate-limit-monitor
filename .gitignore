@@ -1,0 +1,9 @@
+# Local secrets and runtime state
+/config.php
+/.env
+/logs/
+/data/
+/vendor/
+*.log
+*.sqlite
+*.sqlite-journal

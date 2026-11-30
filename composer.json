@@ -1,0 +1,23 @@
+{
+    "name": "qtp/api-rate-limit-monitor",
+    "description": "Dependency-free PHP API rate-limit and latency monitor with Slack/email alerts and a historical dashboard.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo": "*",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-pdo_sqlite": "Allows a zero-setup local demo database"
+    },
+    "autoload": {
+        "psr-4": {
+            "QtpApiMonitor\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
